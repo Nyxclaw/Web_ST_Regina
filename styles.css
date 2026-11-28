@@ -1,13 +1,40 @@
-.Song-section{
-    background-color: #191919;
-    color: #f5f5f5;
+.song-section{
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
     align-items: flex-start;
-    gap: 100px;
-    width: 200vh;
+    gap: 50px;
+    width: auto;
     min-height: 25vh;
+}
+
+.telomeres-section{
+    background-color: #191919;
+    color: #f5f5f5;
+}
+
+.tndnbtg-section{
+    background-color: #1a2351;
+    color: #f5f5f5;
+    flex-direction: row-reverse;
+}
+
+.rain-section{
+    background-color: beige;
+}
+
+.provider-section{
+    background-color: crimson;
+    flex-direction: row-reverse;
+}
+
+.song-image{
+    display: flex;
+}
+
+.song-content{
+    display: flex;
+    flex-direction: column;
 }
 
 .body-section{
