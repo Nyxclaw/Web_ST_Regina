@@ -18,7 +18,7 @@
             <div class="song-content">
                 <h1>Telomeres</h1>
                 <p>"Let the tides carry you back to me..."</p>
-                <button id="abrir">
+                <button data-cancion="Telomeres">
                     "...My arms are open"
                 </button>
             </div>
@@ -32,7 +32,7 @@
             <div class="song-content">
                 <h1>The night does not belong to god</h1>
                 <p>"In turning divine, we tangle endlessly..."</p>
-                <button>
+                <button data-cancion="TNDNBTG">  
                     "...like lovers entwined"
                 </button>
             </div>
@@ -46,7 +46,7 @@
             <div class="song-content">
                 <h1>Rain</h1>
                 <p>"When I open my eyes to the future..."</p>
-                <button>
+                <button data-cancion="Rain">
                     "...I can hear you say my name"
                 </button>
             </div>
@@ -60,7 +60,7 @@
             <div class="song-content">
                 <h1>Provider</h1>
                 <p>"I'm going under this time..."</p>
-                <button>
+                <button data-cancion="Provider">
                     "...I can give you what you want"
                 </button>
             </div>
@@ -69,10 +69,10 @@
 
     <!-- Ventana emergente -->
     <dialog id="mensaje">
-        <h2>
+        <h2 id="titulo">
             Telomeres
         </h2>
-        <p>Texto para telomeres</p>
+        <p id="texto">Texto para telomeres</p>
         <button id="cerrar">
             Cerrar
         </button>

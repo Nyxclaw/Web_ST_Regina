@@ -1,12 +1,46 @@
-const botonAbrir = document.getElementById("abrir");
 const ventana = document.getElementById ("mensaje");
 const botonCerrar = document.getElementById ("cerrar");
+const titulo = document.getElementById ("titulo");
+const texto = document.getElementById ("texto");
 
-console.log (botonAbrir, botonCerrar, ventana);
+const botonesAbrir = document.querySelectorAll("button[data-cancion]")
 
-botonAbrir.addEventListener("click", () => {
-    console.log("Si prendió tu");
+console.log (botonesAbrir, botonCerrar, ventana, titulo, texto);
+
+const canciones = {
+    Telomeres: {
+        titulo: "Telomeres",
+        texto: "mensaje para regis"
+    },
+
+    TNDNBTG: {
+        titulo: "TNDNBTG",
+        texto:"mensaje para regis"
+    },
+
+    Rain: {
+        titulo: "Rain",
+        texto: "mensaje para regis"
+    },
+
+    Provider: {
+        titulo:"Provider",
+        texto:"mensaje para regis"
+    }
+
+}
+
+function mostrarCancion (seleccion){
+    titulo.textContent = canciones[seleccion].titulo;
+    texto.textContent = canciones[seleccion].texto;
     ventana.showModal();
+    };
+
+botonesAbrir.forEach(boton => {
+    boton.addEventListener("click", () => {
+        console.log("Si prendió tu");
+        mostrarCancion(boton.dataset.cancion);
+});
 });
 
 botonCerrar.addEventListener("click", () => {
