@@ -5,8 +5,6 @@ const texto = document.getElementById ("texto");
 
 const botonesAbrir = document.querySelectorAll("button[data-cancion]")
 
-console.log (botonesAbrir, botonCerrar, ventana, titulo, texto);
-
 const canciones = {
     Telomeres: {
         titulo: "Telomeres",
@@ -31,10 +29,11 @@ const canciones = {
 }
 
 function mostrarCancion (seleccion){
-    titulo.textContent = canciones[seleccion].titulo;
-    texto.textContent = canciones[seleccion].texto;
+    const cancion = canciones[seleccion];
+    texto.textContent = cancion.texto;
+    titulo.textContent = cancion.titulo;
     ventana.showModal();
-    };
+    }
 
 botonesAbrir.forEach(boton => {
     boton.addEventListener("click", () => {
