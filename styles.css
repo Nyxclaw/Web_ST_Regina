@@ -1,44 +1,66 @@
 .song-section{
     display: flex;
     flex-direction: row;
-    justify-content: flex-start;
-    align-items: flex-start;
+    justify-content: center;
+    align-items: center;
     gap: 10px;
-    width: auto;
+    width: 100%;
     min-height: 25vh;
+    padding: 16px;
+    box-sizing: border-box;
 }
 
 .telomeres-section{
     background-color: #191919;
     color: #f5f5f5;
-    width: fit-content;
 }
 
 .tndnbtg-section{
     background-color: #1a2351;
     color: #f5f5f5;
     flex-direction: row-reverse;
-    width: fit-content;
 }
 
 .rain-section{
     background-color: beige;
-    width: fit-content;
 }
 
 .provider-section{
     background-color: crimson;
     flex-direction: row-reverse;
-    width: fit-content;
 }
 
 .song-image{
     display: flex;
+    justify-content: center;
+    flex: 0 1 40%;
+    min-width: 0;
+    max-width: 400px;
+}
+
+.song-image img {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+    object-fit: contain;
 }
 
 .song-content{
     display: flex;
     flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    max-width: 600px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.song-content h1 {
+    font-size: clamp(1.2rem, 3vw, 2.5rem);
+}
+
+.song-content p {
+    font-size: clamp(0.85rem, 1.5vw, 1.1rem);
 }
 
 .body-section{
