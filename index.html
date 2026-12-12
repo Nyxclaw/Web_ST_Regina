@@ -69,17 +69,26 @@
 
     <!-- Ventana emergente -->
     <dialog id="mensaje">
-        <h2 id="titulo">
-            
-        </h2>
-        <p id="texto"></p>
+
         <button id="cerrar">
             Cerrar
         </button>
 
-        <!-- Audio -->
-         <audio id="reproductor" controls></audio>
+        <h2 id="titulo"></h2>
 
+        <div class="modal-content">
+
+            <div class="modal-text">
+                <p id="texto"></p>
+            </div>
+
+            <div class="modal-player">
+                <!-- Audio -->
+                <audio id="reproductor" controls></audio>
+            </div>
+
+        </div>
+        
     </dialog>
 
 </body>

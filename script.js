@@ -6,11 +6,15 @@ const reproductor = document.getElementById ("reproductor");
 
 const botonesAbrir = document.querySelectorAll("button[data-cancion]")
 
+// Agregar fondo, incluyendo imagen y si su layout es a la izquierda o derecha.
+// Objeto canciones
 const canciones = {
     Telomeres: {
         titulo: "Telomeres",
         texto: "mensaje para regis",
-        audio: "assets/songs/telomeres.mp3"
+        audio: "assets/songs/telomeres.mp3",
+        fondo: src="",
+        layout: "left"
     },
 
     TNDNBTG: {
