@@ -1,3 +1,21 @@
+:root {
+    --telomeres-bg: #101f2b;
+    --telomeres-text: #cadde5;
+    --telomeres-accent: #7399ae;
+
+    --tndnbtg-bg: #19191d;
+    --tndnbtg-text: #e4e2df;
+    --tndnbtg-accent: #a5a4ac;
+
+    --rain-bg: #d9ded0;
+    --rain-text: #283b32;
+    --rain-accent: #6b806e;
+
+    --provider-bg: #39232f;
+    --provider-text: #eacfd7;
+    --provider-accent: #c5ae88;
+}
+
 .song-section{
     display: flex;
     flex-direction: row;
@@ -11,22 +29,24 @@
 }
 
 .telomeres-section{
-    background-color: #191919;
-    color: #f5f5f5;
+    background-color: var(--telomeres-bg);
+    color: var(--telomeres-text);
 }
 
 .tndnbtg-section{
-    background-color: #1a2351;
-    color: #f5f5f5;
+    background-color: var(--tndnbtg-bg);
+    color: var(--tndnbtg-text);
     flex-direction: row-reverse;
 }
 
 .rain-section{
-    background-color: beige;
+    background-color: var(--rain-bg);
+    color: var(--rain-text);
 }
 
 .provider-section{
-    background-color: crimson;
+    background-color: var(--provider-bg);
+    color: var(--provider-text);
     flex-direction: row-reverse;
 }
 
@@ -57,14 +77,45 @@
 
 .song-content h1 {
     font-size: clamp(1.2rem, 3vw, 2.5rem);
+    font-family: "Cinzel", serif;
+    font-weight: 600;
+    letter-spacing: 2px;
 }
 
 .song-content p {
     font-size: clamp(0.85rem, 1.5vw, 1.1rem);
 }
 
+.song-content button {
+    background-color: transparent;
+    color: inherit;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    padding: 12px 20px;
+
+    font-family: inherit;
+    font-size: clamp(0.75rem, 1vw, 0.9rem);
+
+    align-self: center;
+    max-width: 100%;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.song-content button:hover {
+    background-color: rgba(128, 128, 128, 0.15);
+    transform: translateY(-2px);
+}
+
+.song-content button:active {
+    transform: scale(0.97);
+}
+
 .body-section{
     margin: 0;
+    font-family: "Montserrat", sans-serif;
 }
 
 .modal-content{
@@ -78,8 +129,9 @@
     line-height: 1.0;
 }
 
-#titulo{
+#titulo {
     text-align: center;
+    font-family: "Cinzel", serif;
 }
 
 #reproductor{
