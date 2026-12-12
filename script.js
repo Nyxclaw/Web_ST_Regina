@@ -42,6 +42,7 @@ function mostrarCancion (seleccion){
     texto.textContent = cancion.texto;
     titulo.textContent = cancion.titulo;
     reproductor.src = cancion.audio;
+    ventana.dataset.tema = seleccion;
     ventana.showModal();
     }
 

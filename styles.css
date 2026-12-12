@@ -126,7 +126,9 @@
 
 .modal-text{
     text-align: center;
-    line-height: 1.0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    overflow-wrap: break-word;
 }
 
 #titulo {
@@ -139,13 +141,55 @@
     max-width: 100%;
 }
 
-#mensaje{
-    width: 80%;
+#mensaje {
+    width: 90%;
     max-width: 400px;
-    padding: 12px;
-    border-radius: 40px;
-    border: none;
+    max-height: 85dvh;
+    padding: 24px;
     box-sizing: border-box;
-    background-color: #142e39;
-    color: #d7c6a5;
+
+    border-radius: 24px;
+    border: 0px solid var(--modal-accent);
+
+    background-color: color-mix(
+        in srgb,
+        var(--modal-bg) 20%,
+        transparent
+    );
+
+    color: var(--modal-text);
+
+    backdrop-filter: blur(25px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+
+    overflow-y: auto;
+}
+
+#mensaje::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+#mensaje[data-tema="Telomeres"] {
+    --modal-bg: var(--telomeres-bg);
+    --modal-text: var(--telomeres-text);
+    --modal-accent: var(--telomeres-accent);
+}
+
+#mensaje[data-tema="TNDNBTG"] {
+    --modal-bg: var(--tndnbtg-bg);
+    --modal-text: var(--tndnbtg-text);
+    --modal-accent: var(--tndnbtg-accent);
+}
+
+#mensaje[data-tema="Rain"] {
+    --modal-bg: var(--rain-bg);
+    --modal-text: var(--rain-text);
+    --modal-accent: var(--rain-accent);
+}
+
+#mensaje[data-tema="Provider"] {
+    --modal-bg: var(--provider-bg);
+    --modal-text: var(--provider-text);
+    --modal-accent: var(--provider-accent);
 }
