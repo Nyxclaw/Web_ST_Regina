@@ -202,6 +202,11 @@
     --modal-bg: var(--rain-bg);
     --modal-text: var(--rain-text);
     --modal-accent: var(--rain-accent);
+    background-color: color-mix(
+        in srgb,
+        var(--modal-bg) 85%,
+        transparent
+    );
 }
 
 #mensaje[data-tema="Provider"] {
@@ -241,3 +246,90 @@
     color-scheme: dark;
 }
 
+.modal-player {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+#progreso {
+    width: 100%;
+    margin: 0;
+    accent-color: var(--modal-accent);
+    cursor: pointer;
+}
+
+.player-time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: var(--modal-text);
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-top: 12px;
+}
+
+.player-controls button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+    color: var(--modal-text);
+    border: none;
+    border-radius: 50%;
+
+    width: 44px;
+    height: 44px;
+    font-size: 1.25rem;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+.player-controls #reproducir {
+    width: 60px;
+    height: 60px;
+    border: 1px solid var(--modal-accent);
+    font-size: 1.5rem;
+}
+
+.player-controls button:hover {
+    background-color: rgba(128, 128, 128, 0.15);
+}
+
+.player-controls svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#reproducir svg {
+    width: 26px;
+    height: 26px;
+    fill: currentColor;
+    stroke: none;
+}
+
+#reproducir .icon-pause {
+    display: none;
+}
+
+#reproducir.is-playing .icon-play {
+    display: none;
+}
+
+#reproducir.is-playing .icon-pause {
+    display: block;
+}
