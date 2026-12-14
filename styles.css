@@ -125,9 +125,10 @@
 }
 
 .modal-text{
-    text-align: center;
+    text-align: left;
     font-size: 0.95rem;
     line-height: 1.7;
+    white-space: pre-line;
     overflow-wrap: break-word;
 }
 
